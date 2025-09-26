@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css?family=Alatsi');
+
+html, body {
+    height: 100%;
+    font-family: 'Alatsi';
+}
+
+header {
+    margin-top: -20px;
+    margin-bottom: 0px;
+    width: 100%;
+    background-color: rgb(66, 66, 66);
+    text-align: center;
+}
+
+#header-text, #load-text, #flip-text {
+    color: white;
+    padding: 50px;
+}
+
+footer {
+    position: sticky;
+    display: block;
+    top: 100%;
+    height: 60px;
+    width: 100%;
+    background-color: rgb(66, 66, 66);
+    text-align: center;
+    margin-top: 50px;
+}
+
+#footer-text {
+    color: gray;
+    padding: 20px;
+    margin: 0px;
+}
+
+#footer-text:hover{
+    color: rgb(189, 189, 189);
+}
+
+#privacy {
+    text-align: left;
+}
+
+.screen-dim {
+    display: none;
+    background-color: black;
+    opacity: 80%;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: 1000;
+    text-align: center;
+}
+
+.loading-content {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+
+.loader {
+    border: 16px solid #f3f3f3;
+    border-top: 16px solid rgb(66, 66, 66);
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    animation: spin 2s linear infinite;
+    margin: auto;
+    margin-bottom: 0;
+}
+
+.vertical-center {
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+}
+
+.dropdown-menu {
+    min-width: 100px;
+}
+
+.dropdown-submenu {
+    position: relative;
+}
+
+.dropdown-submenu .dropdown-menu {
+    top: 0;
+    left: 100%;
+    margin-top: -1px;
+}
+
+.key-selector {
+    margin: auto;
+    width: 100px;
+    text-align: center;
+}
+
+.pads {
+    margin: auto;
+    padding: 75px;
+    text-align: center;
+}
+
+.text-section {
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.text-section h1 {
+    line-height: 80px;
+    font-size: 30px;
+}
+
+.text-section ul {
+    display: inline-block;
+    text-align: left;
+}
+
+.text-section p, li {
+    font-size: medium;
+}
+
+.accordion {
+    background-color: rgb(66, 66, 66);
+    color: white;
+    cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    text-align: left;
+    outline: none;
+    transition: 0.4s;
+  }
+
+.active, .accordion:hover {
+background-color: rgb(136, 136, 136);
+}
+
+.panel {
+padding: 0 18px;
+background-color: rgb(246, 246, 246);;
+display: none;
+overflow: hidden;
+text-align: left;
+}
+
+#z1, #z2, #z3, #z4, #z5, #z6, #z7{
+    display: inline-block;
+}
+
+#pad-text {
+    color: rgb(210, 210, 210);
+    padding: 1px;
+    font-size: 20px;
+}
+
+/* Buttons */
+.dropbtn {
+    background-color: rgb(66, 66, 66);
+    color: white;
+    height: 50px;
+    width: 100px;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    position: relative;
+}
+
+.padbtn {
+    background-color: rgb(250, 250, 250);
+    color: black;
+    height: 200px;
+    width: 100px;
+    padding: 10px;
+    font-size: 16px;
+    border-style: solid;
+    border-color: rgb(210, 210, 210);
+    cursor: pointer;
+    touch-action: manipulation;
+}
+  
+.dropbtn:hover, .dropbtn:focus {
+    background-color: rgb(136, 136, 136);
+}
+
+.padbtn:hover {
+    background-color: rgb(240, 240, 240);
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@media only screen and (max-width: 865px) {
+    .dropdown-menu {
+        min-width: 90px;
+    }
+    .dropbtn {
+        width: 90px;
+    }
+    .padbtn {
+        width: 90px;
+    }
+    .pads {
+        padding-top: 50px;
+        padding-right: 10px;
+        padding-left: 10px;
+    }
+    #header-text, #load-text, #request-text {
+        font-size: 30px;
+        padding: 40px;
+    }
+    .text-section h1 {
+        line-height: 40px;
+    }
+}
+
+@media only screen and (max-height: 650px) {
+    .header {
+        margin-bottom: 0px;
+    }
+    .loader {
+        border: 12px solid #f3f3f3;
+        border-top: 12px solid rgb(66, 66, 66);
+        width: 90px;
+        height: 90px;
+        margin-left: 52px;
+    }
+    .key-selector {
+        margin-top: 0px;
+    }
+    #header-text, #load-text, #request-text {
+        padding: 15px;
+        font-size: 25px;
+    }
+    h3 {
+        font-size: 20px;
+    }
+    #load-text {
+        margin-top: 20px;
+    }
+    .pads {
+        padding-top: 30px;
+    }
+    .padbtn {
+        height: 100px;
+    }
+    .text-section {
+        padding: 10px;
+    }
+    .text-section h1 {
+        font-size: 20px;
+        line-height: 50px;
+    }
+    .text-section p, li {
+        font-size: small;
+    }
+}

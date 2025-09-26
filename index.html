@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-adsense-account" content="ca-pub-6916525803375895">
+    
+    <title>Chord Progression Studio</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/main.css"/>
+
+    <script type="module" src="assets/scripts/js/main.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6916525803375895"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <header>
+        <h1 id="header-text">Chord Progression Studio</h1>
+    </header>
+
+    <section class="text-section">
+        <h1>How It Works</h1>
+        <ul>
+            <li>Tap on the pads to play different chords</li>
+            <li>Interact with the Pad button to set the pad into a specific chord</li>
+            <li>Optionally select a key to set all chords into a specific key</li>
+            <!-- <li>The initial position of the chords follow [I - ii - iii - IV - V - vi - vii dim] for major keys</li>
+            <li>The initial position of the chords follow [i - ii dim - III - iv - v - VI - VII] for minor keys</li> -->
+            <li>Combine chords to create your progression</li>
+            <li>Experiment and have fun!</li>
+        </ul>
+    </section>
+
+    <!--Key Selector-->
+    <div class="key-selector">
+
+        <h3>Key</h3>
+        <div id="key-dropdown" class="dropdown" style="display: none;">
+            <button class="dropbtn" type="button" data-toggle="dropdown">---
+                <span class="caret"></span>
+            </button>
+            <ul class="dropdown-menu">
+                <!-- Dropdown options will be dynamically populated -->
+            </ul>
+        </div>
+    </div>
+    <!--Key Selector-->
+
+    <!-- Pads -->
+    <div class="pads">
+
+        <div id="chord-dropdown" class="dropdown" style="display: none;">
+            <button class="dropbtn" type="button" data-toggle="dropdown">---
+                <span class="caret"></span>
+            </button>
+            <ul class="dropdown-menu">
+                <!-- Dropdown options will be dynamically populated -->
+            </ul>
+        </div>
+
+        <div class="pad-zone" id="z1">
+            <div class="sound-pad">
+                <button onclick="playPad(1)" id="Pad1" class="padbtn">
+                    <h2 id="pad-text">Tap</h2>
+                </button>
+            </div>
+        </div>
+
+        <div class="pad-zone" id="z2">
+            <div class="sound-pad">
+                <button onclick="playPad(2)" id="Pad2" class="padbtn">
+                    <h2 id="pad-text">Tap</h2>
+                </button>
+            </div>
+        </div>
+
+        <div class="pad-zone" id="z3">
+            <div class="sound-pad">
+                <button onclick="playPad(3)" id="Pad3" class="padbtn">
+                    <h2 id="pad-text">Tap</h2>
+                </button>
+            </div>
+        </div>
+
+        <div class="pad-zone" id="z4">
+            <div class="sound-pad">
+                <button onclick="playPad(4)" id="Pad4" class="padbtn">
+                    <h2 id="pad-text">Tap</h2>
+                </button>
+            </div>
+        </div>
+
+        <div class="pad-zone" id="z5">
+            <div class="sound-pad">
+                <button onclick="playPad(5)" id="Pad5" class="padbtn">
+                    <h2 id="pad-text">Tap</h2>
+                </button>
+            </div>
+        </div>
+        
+        <div class="pad-zone" id="z6">
+            <div class="sound-pad">
+                <button onclick="playPad(6)" id="Pad6" class="padbtn">
+                    <h2 id="pad-text">Tap</h2>
+                </button>
+            </div>
+        </div>
+
+        <div class="pad-zone" id="z7">
+            <div class="sound-pad">
+                <button onclick="playPad(7)" id="Pad7" class="padbtn">
+                    <h2 id="pad-text">Tap</h2>
+                </button>
+            </div>
+        </div>
+
+    </div>
+    <!-- Pads -->
+
+    <section class="text-section">
+        <h1>Tips for Creating Chord Progressions</h1>
+        <ul>
+            <li>The initial position of the chords follow [ I - ii - iii - IV - V - vi - vii dim ] for major keys or [ i - ii dim - III - iv - v - VI - VII ] for minor keys</li>
+            <li>Start with a simple [ I - IV - V - I ] progression for a classic sound</li>
+            <li>Try giving each chord you play time to settle before playing another one, a chord progression usually just serves as the background chords rather than the main melody</li>
+            <li>Experiment with minor chords to add emotion to your music</li>
+            <li>Try using seventh chords for more emotional chords</li>
+        </ul>
+    </section>
+
+    <section class="text-section">
+        <h1>About Chord Progression Studio</h1>
+        <p>Chord Progression Studio is a simple yet powerful tool for musicians and producers. It helps you create beautiful chord progressions in any key, making songwriting and music production easier than ever.</p>
+        <p>Whether you're a beginner or an experienced musician, this app provides an intuitive interface to experiment with chords and discover new musical ideas.</p>
+    </section>
+
+    <section class="text-section">
+        <h1>FAQ</h1>
+        <button class="accordion">What do the letters mean?</button>
+        <div class="panel">
+            <h4>Note names:</h4>
+            <p>The first letter in the chord name indicates the root note of the chord.</p>
+            <p>[ Do - Re - Mi - Fa - Sol - La - Ti ] = [ C - D - E - F - G - A - B ]</p>
+            <a href="https://en.wikipedia.org/wiki/Musical_note" target="_blank">More information</a>
+        </div>
+        <button class="accordion">What does b/# mean?</button>
+        <div class="panel">
+            <h4>Note accidentals:</h4>
+            <ul>
+                <li>Flat (b): one semitone below the original pitch of the note.</li>
+                <li>Sharp (#): one semitone above the original pitch of the note.</li>
+            </ul>
+            <p><a href="https://en.wikipedia.org/wiki/Accidental_(music)" target="_blank">More information</a></p>
+        </div>
+        <button class="accordion">Why some chords have 'm' or 'dim'?</button>
+        <div class="panel">
+            <h4>Chord types:</h4>
+            <ul>
+                <li>Major: [nothing]</li>
+                <li>Minor: [m]</li>
+                <li>Diminished: [dim]</li>
+            </ul>
+            <p><a href="https://en.wikipedia.org/wiki/Chord_(music)" target="_blank">More information</a></p>
+        </div>
+        <button class="accordion">What does the '7' mean?</button>
+        <div class="panel">
+            <h4>Extended chords:</h4>
+            <p>7th chords are one type of extended chords, which means it includes an additional interval on top of the basic triad. In this case a 7th interval.</p>
+            <p><a href="https://en.wikipedia.org/wiki/Interval_(music)" target="_blank">More information</a></p>
+        </div>
+        <button class="accordion">What does the number at the end mean?</button>
+        <div class="panel">
+            <h4>Octave:</h4>
+            <p>The number indicates the octave at which the root of the chord is positioned.</p>
+            <ul>
+                <li>Lower number: lower pitch</li>
+                <li>Higher number: higher pitch</li>
+            </ul>
+            <p><a href="https://en.wikipedia.org/wiki/Octave" target="_blank">More information</a></p>
+        </div>
+        <button class="accordion">What does the roman numbers mean?</button>
+        <div class="panel">
+            <h4>Scale degrees:</h4>
+            <p>Each pad position represents a scale degree [ Tonic (I/i) - Supertonic (II/ii) - Mediant (III/iii) - Subdominant (IV/iv) - Dominant (V/v) - Submediant (VI/vi) - Subtonic (VII/vii) ]</p>
+            <ul>
+                <li>Uppercase number: Major chord</li>
+                <li>Lowercase number: Minor chord</li>
+            </ul>
+            <p>Major and minor keys have a specific arrangement of major and minor chords to preserve the key accidentals.</p>
+            <p><a href="https://en.wikipedia.org/wiki/Chord_progression" target="_blank">More information</a></p>
+        </div>
+    </section>
+
+    <div class="screen-dim" id="flip-request">
+        <div class="vertical-center">
+            <h1 id="flip-text">Flip your device for a better experience</h1>
+        </div>
+    </div>
+
+    <div class="screen-dim" id="loading">
+        <div class="loading-content">
+            <div class="loader"></div>
+            <h1 id="load-text">Loading sounds</h1>
+        </div> 
+    </div>
+
+    <footer>
+        <!-- <a href="privacy_policy.html" style="text-decoration: none;">
+            <h4 id="footer-text">Privacy Policy</h4>
+        </a> -->
+        <h4 id="footer-text">Created by Axl Daniel Jiménez Borges</h4>
+    </footer>
+
+    <script>
+        $(document).ready(function(){
+          $('.dropdown-submenu a.test').on("click", function(e){
+            $(this).next('ul').toggle();
+            e.stopPropagation();
+            e.preventDefault();
+          });
+        });
+    </script>
+
+</body>
+</html>
